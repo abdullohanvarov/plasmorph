@@ -1,0 +1,27 @@
+[
+  {
+    "id": "stillwater",
+    "name": "Stillwater",
+    "version": "1.1.0",
+    "palette": [
+      "#235456",
+      "#78aea2",
+      "#e2e9cf",
+      "#f5be88",
+      "#cd765d"
+    ],
+    "parts": [
+      "Wallpaper",
+      "Colors",
+      "Icons",
+      "Panel",
+      "Widgets"
+    ],
+    "folder": "Stillwater",
+    "profile": "stillwater",
+    "sha256": "931af871ab0ff2ce837d4770e57ecf674f2a740ee0350d1a2aea09fe3c5eb3c8",
+    "file": "stillwater-931af871ab0f.tar.gz",
+    "image": "stillwater-931af871ab0f.png",
+    "size": 6528547
+  }
+]

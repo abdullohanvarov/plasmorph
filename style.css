@@ -1,0 +1,33 @@
+window.plasmorph, .plasmorph box, .plasmorph label, .plasmorph button, .plasmorph entry {
+ font-family: "Noto Sans", sans-serif; font-size: 14px; color:#ebeaf2; text-shadow:none;
+}
+window.plasmorph,.plasmorph .content,.plasmorph viewport {background:#191a20;}
+.plasmorph .rail {background:#121318; border-right:1px solid #303139;padding:24px 16px 16px;}
+.plasmorph .brand {font-size:23px;font-weight:800;letter-spacing:-1px;}
+.plasmorph .title {font-size:30px;font-weight:800;letter-spacing:-1px;}
+.plasmorph .sub {color:#abaebd;font-size:13px;}
+.plasmorph .kicker {color:#9395a8;font-size:11px;letter-spacing:1.5px;font-weight:bold;}
+.plasmorph .strong {font-weight:700;}
+.plasmorph button, .plasmorph entry {background:#22232b;box-shadow:none;border:1px solid #373843;border-radius:10px;min-height:22px;padding:9px 13px;}
+.plasmorph button:hover {background:#30313d;border-color:#55566a;}
+.plasmorph button:disabled {opacity:.45;}
+.plasmorph button.row {background:transparent;border-color:transparent;padding:10px;}
+.plasmorph button.row:hover {background:#202129;}
+.plasmorph button.selected,.plasmorph button.selected:hover {background:#302a47;border-color:#7763bd;}
+.plasmorph .selected .strong {color:#d7cdff;}
+.plasmorph button.primary {background:#b9a6ff;color:#201936;font-weight:800;border:0;padding:12px 22px;}
+.plasmorph button.primary label {color:#201936;font-weight:800;}
+.plasmorph button.primary:hover {background:#cdc0ff;}
+.plasmorph button.preview {border:none;background:transparent;padding:0;}
+.plasmorph button.preview:hover {opacity:.92;}
+.plasmorph .badge {background:#2a2938;color:#c5b8fa;padding:4px 9px;border-radius:7px;font-size:12px;font-weight:700;}
+.plasmorph .actionbar {border-top:1px solid #34353f;padding:16px 28px;background:#1e1f26;}
+.plasmorph .mode {padding:13px 15px;}
+.plasmorph .chip {padding:7px 12px;border-radius:20px;}
+.plasmorph .mint {color:#89dec8;}
+.plasmorph .ghost {background:transparent;border:none;}
+.plasmorph image {color:#bcb7d1;}
+.plasmorph entry {caret-color:white;}
+.plasmorph .notice {background:#272832;padding:12px 16px;border-radius:10px;}
+.plasmorph .notice label {font-size:13px;color:#bbbccc;}
+.plasmorph viewport.list {background:#121318;}
