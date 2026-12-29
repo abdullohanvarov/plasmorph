@@ -1,0 +1,7 @@
+{
+  "id": "lunar-ink",
+  "name": "Lunar Ink",
+  "version": "1.1.0",
+  "palette": ["#202032", "#555073", "#9d88cf", "#d8c5ff", "#efacc7"],
+  "parts": ["Wallpaper", "Colors", "Icons", "Panel", "Widgets"]
+}

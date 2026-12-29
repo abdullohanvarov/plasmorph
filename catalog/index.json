@@ -23,5 +23,30 @@
     "file": "stillwater-931af871ab0f.tar.gz",
     "image": "stillwater-931af871ab0f.png",
     "size": 6528547
+  },
+  {
+    "id": "lunar-ink",
+    "name": "Lunar Ink",
+    "version": "1.1.0",
+    "palette": [
+      "#202032",
+      "#555073",
+      "#9d88cf",
+      "#d8c5ff",
+      "#efacc7"
+    ],
+    "parts": [
+      "Wallpaper",
+      "Colors",
+      "Icons",
+      "Panel",
+      "Widgets"
+    ],
+    "folder": "Lunar-Ink",
+    "profile": "custom",
+    "sha256": "ecd02027990b878030543de8cfef14ad35d8be8355efb80280e34d30277a22b1",
+    "file": "lunar-ink-ecd02027990b.tar.gz",
+    "image": "lunar-ink-ecd02027990b.png",
+    "size": 7818375
   }
 ]

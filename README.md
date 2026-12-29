@@ -13,7 +13,10 @@ Change your whole KDE Plasma 6 desktop, or only the parts you like. Pick a theme
 
 ![Choosing only the wallpaper and panel](docs/choose-parts.png)
 
-Plasmorph comes with one theme, **Stillwater**: an alpine lake, five desktop widgets and a floating panel.
+Plasmorph comes with two themes:
+
+- **Stillwater:** an alpine lake, five desktop widgets and a floating panel.
+- **Lunar Ink:** twilight mountains, a slim top bar, a floating dock and nine widgets.
 
 ## Requirements
 
@@ -28,10 +31,10 @@ sudo apt install python3-gi gir1.2-gtk-3.0 librsvg2-common
 
 ## Install
 
-Download `Plasmorph-0.1.0-linux.tar.gz` from the [latest release](https://github.com/abdullohanvarov/plasmorph/releases/latest), then:
+Download `Plasmorph-0.2.0-linux.tar.gz` from the [latest release](https://github.com/abdullohanvarov/plasmorph/releases/latest), then:
 
 ```bash
-tar -xzf Plasmorph-0.1.0-linux.tar.gz
+tar -xzf Plasmorph-0.2.0-linux.tar.gz
 cd Plasmorph
 ./run.sh
 ```
@@ -42,6 +45,7 @@ To add it to your application menu, run `./install.sh`. Keep the folder where it
 
 - A new panel replaces **all** your current panels. New widgets replace the ones on your first screen.
 - The full Stillwater desktop also changes Konsole and the lock screen wallpaper.
+- Lunar Ink uses extra dock styling, cursors and window borders if they are already installed. Its [README](https://github.com/abdullohanvarov/Lunar-Ink) lists them. Plasmorph does not download them.
 - Backups are in `~/.local/state/plasmorph`, and **Backups** in the app opens the folder. Restoring is manual: there is no undo button yet.
 - If old widgets still show, sign out and back in.
 
@@ -73,10 +77,11 @@ tar -czf MyTheme.tar.gz MyTheme
 
 ## Test and build
 
-The test applies the theme in a separate virtual Plasma session with its own home folder, so your desktop is not touched. It needs Debian's KWin and Plasma packages.
+The tests apply each theme in a separate virtual Plasma session with its own home folder, so your desktop is not touched. It needs Debian's KWin and Plasma packages.
 
 ```bash
-bash tests/session.sh apply.sh
+THEME=stillwater bash tests/session.sh apply.sh
+THEME=lunar-ink bash tests/session.sh apply.sh
 ./build.sh
 ```
 
@@ -84,6 +89,6 @@ bash tests/session.sh apply.sh
 
 GPL-3.0-or-later. See [LICENSE](LICENSE).
 
-Stillwater's dock is adapted from KDE's plasma-desktop, and its icons come from [McMojave-circle](https://github.com/vinceliuice/McMojave-circle) by Vince Liuice. Their license texts and credits are inside the theme package. Weather data is from Open-Meteo.
+Stillwater's dock is adapted from KDE's plasma-desktop, and its icons come from [McMojave-circle](https://github.com/vinceliuice/McMojave-circle) by Vince Liuice. Lunar Ink is packaged from [its own repository](https://github.com/abdullohanvarov/Lunar-Ink) with `themes/lunar-ink/pack.sh`. License texts and credits are inside each theme package. Weather data is from Open-Meteo.
 
 Made by [Abdulloh Anvarov](https://anvarov.me).

@@ -2,7 +2,7 @@
 # Creates dist/Plasmorph-<version>-linux.tar.gz with the app and its catalog.
 set -eu
 cd "$(dirname "$(realpath "$0")")"
-version=${1:-0.1.0}
+version=${1:-0.2.0}
 mkdir -p dist
 VERSION=$version /usr/bin/python3 -B - <<'PY'
 from catalog import LIB,digest,listing
